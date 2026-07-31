@@ -9,7 +9,7 @@ The model is trained on the Kaggle "Heart Disease Dataset". It contains 14 colum
 ## How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Nirvan2004/End-to-End-Machine-Learning-Model-Deployment.git
+   git clone https://github.com/AnimeshSingh913/End-to-End-Machine-Learning-Model-Deployment.git
    cd End-to-End-Machine-Learning-Model-Deployment
    ```
 2. Install dependencies:
@@ -46,7 +46,7 @@ curl -X POST http://localhost:5000/predict \
 ```
 
 ## Live Deployment Links
-- **GitHub Repository**: [End-to-End-Machine-Learning-Model-Deployment](https://github.com/Nirvan2004/End-to-End-Machine-Learning-Model-Deployment.git)
+- **GitHub Repository**: [End-to-End-Machine-Learning-Model-Deployment](https://github.com/AnimeshSingh913/End-to-End-Machine-Learning-Model-Deployment.git)
 - **Render URL**: `[Insert Live Render URL Here once deployed]`
 
 ## Conclusion
