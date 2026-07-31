@@ -47,7 +47,7 @@ curl -X POST http://localhost:5000/predict \
 
 ## Live Deployment Links
 - **GitHub Repository**: [End-to-End-Machine-Learning-Model-Deployment](https://github.com/AnimeshSingh913/End-to-End-Machine-Learning-Model-Deployment.git)
-- **Render URL**: `[Insert Live Render URL Here once deployed]`
+- **Render URL**: `https://end-to-end-machine-learning-model-kffs.onrender.com`
 
 ## Conclusion
 This project successfully demonstrates a complete machine learning lifecycle, achieving an impressive accuracy of over 98% on the test set using a Random Forest classifier. The primary challenge during deployment was ensuring the environment dependencies and API payload shapes exactly matched the model's expected inputs, preventing runtime schema errors in the production Flask server. Implementing MLOps principles is essential in machine learning projects because it bridges the gap between static model training and scalable software systems. By managing environments and automating REST API exposure, MLOps transforms isolated data science experiments into reliable, testable, and accessible production services that deliver real-world value.
