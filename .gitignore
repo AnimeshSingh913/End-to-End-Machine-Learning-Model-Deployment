@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Explicitly NOT ignoring model.pkl and heart.csv as per requirements
+!model.pkl
+!heart.csv
